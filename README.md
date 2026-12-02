@@ -26,6 +26,6 @@ Team Members (Batch 63 / 32)
 
 Rupesh Ranjan (Team Leader) — S26CSEU2238
 
-Veer Nain — S26CSEU2237
+Veer Nain — S26CSEU2237  https://github.com/veernain
 
 Rishab Jain — S26CSEU2217
