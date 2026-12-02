@@ -21,7 +21,7 @@ A simple, menu-driven Python console application built as part of the **Computat
 
 ## How to Run
 ```bash
-python expenset
+python 
 
 
 Team Members (Batch 63 / 32)
