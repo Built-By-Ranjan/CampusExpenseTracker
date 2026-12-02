@@ -19,9 +19,7 @@ A simple, menu-driven Python console application built as part of the **Computat
 - `CampusExpenseTrackerMilestone2_2.docx` — Final Milestone 2 Project Report
 - `CampusExpenseTrackerPresentation_2.pptx` — Project Presentation
 
-## How to Run
-```bash
-python 
+
 
 
 Team Members (Batch 63 / 32)
